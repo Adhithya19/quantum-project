@@ -1,0 +1,7 @@
+numpy
+pillow
+scikit-learn
+matplotlib
+qiskit>=1.0,<2.0
+qiskit-machine-learning>=0.7,<0.9
+qiskit-algorithms>=0.3
